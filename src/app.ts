@@ -3,6 +3,7 @@ import cors from "cors";
 import "dotenv/config";
 import {authRoute} from "./modules/auth/auth.route";
 import sendResponse from "./utils/sendResponse";
+import { bookingRouter } from "./modules/booking/bookings.route";
 
 
 const app: Application = express();
