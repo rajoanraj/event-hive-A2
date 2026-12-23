@@ -2,6 +2,7 @@ import express, { Application } from "express";
 import cors from "cors";
 import "dotenv/config";
 import {authRoute} from "./modules/auth/auth.route";
+import { eventsRouter } from "./modules/events/events.route";
 import sendResponse from "./utils/sendResponse";
 import { bookingRouter } from "./modules/booking/bookings.route";
 
