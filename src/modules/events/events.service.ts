@@ -1,6 +1,6 @@
 import { pool } from "../../config/db";
 import AppError from "../../utils/appError";
-import type { IEventsPayload } from "./event.interface";
+import type { IEventsPayload } from "./events.interface";
 
 const createEventsIntoDB = async (
   payload: IEventsPayload,

@@ -52,7 +52,7 @@ const loginIntoDB = async (payload: { email: string; password: string }) => {
 
   //* generate token and payload??
   const jwtPayload = { id: user.id, role: user.role };
-  const access_token = jwt.sign(jwtPayload, config.access_secrete, {
+  const access_token = jwt.sign(jwtPayload, config.jwtSecret, {
     expiresIn: "7d",
   });
 
